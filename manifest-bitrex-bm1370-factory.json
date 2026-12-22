@@ -1,0 +1,17 @@
+{
+  "name": "BitRex Miner (1x BM1370) — Factory",
+  "version": "v1.1.3-brx1",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "bins-BitRex-BM1370/bootloader.bin", "offset": 0 },
+        { "path": "bins-BitRex-BM1370/partition-table.bin", "offset": 32768 },
+        { "path": "bins-BitRex-BM1370/esp-miner.bin", "offset": 65536 },
+        { "path": "bins-BitRex-BM1370/www.bin", "offset": 4259840 },
+        { "path": "bins-BitRex-BM1370/ota_data_initial.bin", "offset": 15794176 }
+      ]
+    }
+  ]
+}

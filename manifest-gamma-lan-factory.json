@@ -10,7 +10,7 @@
         { "path": "bins-gamma-lan/partition-table.bin", "offset": 32768 },
         { "path": "bins-gamma-lan/esp-miner.bin?v=fixed3", "offset": 65536 },
         { "path": "bins-gamma-lan/www.bin", "offset": 4259840 },
-        { "path": "bins-gamma-lan/ota_data_initial.bin", "offset": 15794144 }
+        { "path": "bins-gamma-lan/ota_data_initial.bin", "offset": 15794176 }
       ]
     }
   ]

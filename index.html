@@ -186,7 +186,7 @@
     ESP Web Tools · Web Serial
   </div>
   <h1>Flash your miner <span>straight from the browser</span></h1>
-  <p>Official ESP-Miner v1.1.0.1 base with BitRex and NerdOCTAXE-Gamma LAN board support.
+  <p>ESP-Miner based BitRex firmwares: 4× BM1373, the new 1× BM1370 board (v1.1.3 base) and NerdOCTAXE-Gamma LAN.
      No drivers, no installers — connect USB-C and click.</p>
   <div class="pills">
     <span class="pill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Verified binaries (MD5-checked)</span>
@@ -211,18 +211,18 @@
 
     <!-- BitRex -->
     <div class="fw">
-      <span class="badge g">For BitRex board · v1.1.0.1</span>
+      <span class="badge g">For BitRex board · v1.1.2-active-test</span>
       <h3>⛏ BitRex — 4× BM1373</h3>
-      <p class="desc">ESP-Miner v1.1.0.1 + BitRex board class + ThemeBitrex neon-green UI + calibrated TPS53647 (R1=66.5k) &amp; TMP1075 (U19 ASIC / U18 VRM) + LAN-Adapter (W5500) support.</p>
+      <p class="desc">ESP-Miner v1.1.2 BitRex active-test build + ThemeBitrex neon-green UI + TPS53647 (R1=66.5k) &amp; TMP1075 (U19 ASIC / U18 VRM) + LAN-Adapter (W5500) support. Experimental — not hardware validated yet.</p>
       <div class="specs">
         <span class="spec">Chip <b>ESP32-S3</b></span>
         <span class="spec">ASIC <b>4× BM1373</b></span>
-        <span class="spec">Version <b>v1.1.0.1</b></span>
-        <span class="spec">Build <b>2026-10-11</b></span>
+        <span class="spec">Version <b>v1.1.2-active-test</b></span>
+        <span class="spec">Build <b>2026-12-07</b></span>
         <span class="spec">App <b>3.3 MB</b></span>
       </div>
       <ul class="feats">
-        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Hashboard: TPS53647 (4-phase, Imax=89A) + EMC2302 fans + 2× TMP1075 (U19=0x49 ASIC, U18=0x48 VRM)</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Hashboard: TPS53647 (4-phase, Imax=89A) + EMC2302 fans + 2× TMP1075 (U19=0x48 ASIC, U18=0x49 VRM)</li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> BitRex LAN-Adapter (W5500) — ETH preferred, WiFi fallback</li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> ThemeBitrex (#11d51e) LCD &amp; AxeOS v2 UI, solo-mining verification, mDNS discovery</li>
       </ul>
@@ -233,32 +233,32 @@
           <p class="mode-note" id="noteBitrex"></p>
         </div>
         <esp-web-install-button id="btnBitrexU" manifest="manifest-bitrex-update.json">
-          <button slot="activate">⬆&nbsp; Flash BitRex v1.1.0.1 update</button>
+          <button slot="activate">⬆&nbsp; Flash BitRex v1.1.2-active-test update</button>
         </esp-web-install-button>
         <esp-web-install-button id="btnBitrexF" manifest="manifest-bitrex-factory.json" style="display:none">
-          <button slot="activate" class="amber">🗑&nbsp; Flash BitRex v1.1.0.1 factory</button>
+          <button slot="activate" class="amber">🗑&nbsp; Flash BitRex v1.1.2-active-test factory</button>
         </esp-web-install-button>
         <div class="status" id="stBitrex">
           <div class="msg"><span class="dot"></span><span class="txt">Waiting…</span></div>
           <div class="bar"><i></i></div>
         </div>
         <details class="md5">
-          <summary>Binary checksums (MD5 &amp; SHA256) — v1.1.0.1</summary>
+          <summary>Binary checksums (MD5 &amp; SHA256) — v1.1.2-active-test</summary>
           <code># MD5
-esp-miner.bin                        b79674e3ba8a4c676107713807d60330
-www.bin                              3da7e9cf776ce643869bf2d1a3c35fea
-bootloader.bin                       6d81acf8a105a6d8a2fc838f85d48de7
+esp-miner.bin                        b8d12bce98190e877032f155c1da9c04
+www.bin                              4f116229cc5663db6ea854caefafc1c9
+bootloader.bin                       9adebf4fcccce2382d64f9ca4e99c301
 partition-table.bin                  5564bf7cc6773a0af894079b83d28500
 ota_data_initial.bin                 84d04c9d6cc8ef35bf825d51a5277699
-esp-miner-factory-BitRex-v1.1.0.1.bin b5d431b73c625f1ab555d30cb63a246a
+esp-miner-factory-BitRex-v1.1.2-active-test.bin 04a8ab6d1b3286da9df7411c8e5d45af
 
 # SHA256
-esp-miner.bin                        8059d367ee62c9f8209fe5594ed2755dd64c2ba121de7d53dd9b673764c84a5a
-www.bin                              f3802dee920ab3413faacf38b62d49ec4abe798635e1919185bc5dcf7a3af0e6
-bootloader.bin                       4af3c368a62152a902cb020932a467351525e73ab8fc82280d63acbe279027c7
+esp-miner.bin                        f4212b47394384916622cb492a499765ef90e784e173de09057621d1b9ee3a26
+www.bin                              e323c41f69890b8a7d386b260452b095700e15cf43c0c32cb8564bb0ab52a59f
+bootloader.bin                       59d336cd8dedbcec50dcd907c0eaf98fb91d89212b260615692dd2dfe98ba73a
 partition-table.bin                  392125fd8d91d3fbf8f4b5dde20032f047492e2415c339b4bf222eaf14732dc3
 ota_data_initial.bin                 7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f
-esp-miner-factory-BitRex-v1.1.0.1.bin ebed3982050926eb2627de4b16004eb9c4194a3ec72be61cf655f38e75a4802b</code>
+esp-miner-factory-BitRex-v1.1.2-active-test.bin b719591e3e3e8b29967a12f9ba6ce9d9e9271fb5d8aea67a05b9101e1ec59fa3</code>
         </details>
       </div>
     </div>
@@ -299,20 +299,20 @@ esp-miner-factory-BitRex-v1.1.0.1.bin ebed3982050926eb2627de4b16004eb9c4194a3ec7
         <details class="md5">
           <summary>Binary checksums (MD5 &amp; SHA256) — v1.1.0.1</summary>
           <code># MD5
-esp-miner.bin                        dadf32cb8428fe0f1233f592d0078346
+esp-miner.bin                        c3213ee78edb1c779b34053a015ee9bd
 www.bin                              3da7e9cf776ce643869bf2d1a3c35fea
-bootloader.bin                       f4fd0fb03777f435dd93013c1438bc39
+bootloader.bin                       f74f5089d4be0528b372b01bbfb96a8d
 partition-table.bin                  5564bf7cc6773a0af894079b83d28500
 ota_data_initial.bin                 84d04c9d6cc8ef35bf825d51a5277699
-esp-miner-factory-NewPac-v1.1.0.1.bin 201db07aad6931c315be90dcc2f6c5d2
+esp-miner-factory-NewPac-v1.1.0.1.bin 3f138cd5c41d0b2aca894ec06ecff749
 
 # SHA256
-esp-miner.bin                        e6d31e408fa3d3d7f6135cdfa710b733c29c800487ac2533c6894db4e32d3496
+esp-miner.bin                        4e06bd3426e7abae7325bb0f00f629c13586b299123f2b939892f82c6b1404df
 www.bin                              f3802dee920ab3413faacf38b62d49ec4abe798635e1919185bc5dcf7a3af0e6
-bootloader.bin                       6019d12bab8fb6a84a6af52aca044af40adcb78f97005053ef6bfac6d9576b2c
+bootloader.bin                       16d4c702ae095d9c07cd847b09ce60d9af3124fab59287ed41fd244d1d818618
 partition-table.bin                  392125fd8d91d3fbf8f4b5dde20032f047492e2415c339b4bf222eaf14732dc3
 ota_data_initial.bin                 7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f
-esp-miner-factory-NewPac-v1.1.0.1.bin c8352ed03eb649fa1d1738dbc7ccb1259011175f3552cc764dc7d10c9e6b1daa</code>
+esp-miner-factory-NewPac-v1.1.0.1.bin 006dbe540dccebf9d2f35c06db274e21789f6f50a99f6baba2e698d75f472653</code>
         </details>
       </div>
     </div>
@@ -351,7 +351,7 @@ esp-miner-factory-NewPac-v1.1.0.1.bin c8352ed03eb649fa1d1738dbc7ccb1259011175f35
         </div>
         <details class="md5">
           <summary>Binary checksums (MD5) — v1.1.0-fixed-v3</summary>
-          <code>esp-miner.bin        dc366c7b1d45572dd666730cb5e19ffe
+          <code>esp-miner.bin        e221ae28ff5b3bf68388ee75cd3d1435
 www.bin              0a30ad94003b56a23de8f0395107649c
 bootloader.bin       e52478d24c902990d9218b704752677a
 partition-table.bin  5564bf7cc6773a0af894079b83d28500
@@ -359,6 +359,62 @@ ota_data_initial.bin 84d04c9d6cc8ef35bf825d51a5277699</code>
         </details>
       </div>
     </div>
+
+    <!-- BitRex BM1370 (1x) -->
+    <div class="fw">
+      <span class="badge a">New board · 1× BM1370 · v1.1.3-brx1</span>
+      <h3>🦖 BitRex — 1× BM1370 (BitRex_BM1370_1)</h3>
+      <p class="desc">ESP-Miner v1.1.3 + BitRexBM1370 board class for the BitRex_BM1370_1 hardware (single BM1370, 1-phase TPS53647) + ThemeBitrex neon-green UI + LAN-Adapter (W5500) support.</p>
+      <div class="specs">
+        <span class="spec">Chip <b>ESP32-S3</b></span>
+        <span class="spec">ASIC <b>1× BM1370</b></span>
+        <span class="spec">Version <b>v1.1.3-brx1</b></span>
+        <span class="spec">Input <b>12 V</b></span>
+        <span class="spec">App <b>3.4 MB</b></span>
+      </div>
+      <ul class="feats">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="3"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg> <span><b>Experimental — not yet validated on real hardware.</b> First power-up: limit the PSU current and check the core voltage before letting it hash.</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> TPS53647 single-phase (CSD95472) + EMC2302 dual fans (M2 ASIC / M1 VR) + 2× TMP1075 (0x48 ASIC area / 0x49 VR)</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> BitRex LAN-Adapter (W5500) auto-detect — ETH preferred, WiFi fallback</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Conservative defaults: 525 MHz / 1150 mV, 40 A over-current latch, 1500 ms job interval</li>
+      </ul>
+      <div class="flash-zone">
+        <div class="mode" id="modeBm1370" data-mode="update">
+          <button type="button" class="mode-btn on" data-mode="update">⬆ Update — keep settings</button>
+          <button type="button" class="mode-btn" data-mode="factory">🗑 Factory — full reset</button>
+          <p class="mode-note" id="noteBm1370"></p>
+        </div>
+        <esp-web-install-button id="btnBm1370U" manifest="manifest-bitrex-bm1370-update.json">
+          <button slot="activate" class="amber">⬆&nbsp; Flash BitRex-BM1370 v1.1.3-brx1 update</button>
+        </esp-web-install-button>
+        <esp-web-install-button id="btnBm1370F" manifest="manifest-bitrex-bm1370-factory.json" style="display:none">
+          <button slot="activate" class="amber">🗑&nbsp; Flash BitRex-BM1370 v1.1.3-brx1 factory</button>
+        </esp-web-install-button>
+        <div class="status" id="stBm1370">
+          <div class="msg"><span class="dot"></span><span class="txt">Waiting…</span></div>
+          <div class="bar"><i></i></div>
+        </div>
+        <details class="md5">
+          <summary>Binary checksums (MD5 &amp; SHA256) — v1.1.3-brx1</summary>
+          <code># MD5
+esp-miner.bin                        4f6c8b79ea0b484dc03cec0bb7f26315
+www.bin                              c8b09e6f1b3425f0cce7c2026f6a401d
+bootloader.bin                       d6ac0a16fb8a714d05bd3ac3c0d16ecd
+partition-table.bin                  5564bf7cc6773a0af894079b83d28500
+ota_data_initial.bin                 84d04c9d6cc8ef35bf825d51a5277699
+esp-miner-factory-BitRex-BM1370-v1.1.3-brx1.bin 768b80aaa1326e1f4c7b9d9b3f584c98
+
+# SHA256
+esp-miner.bin                        9a096cdbecf1b11afe7a5cffcb03759bfe28f817251dd14265ae31769dbd666a
+www.bin                              e952da394c903ec851381f21778af79235c8c5c0bce767cdb5e69415fc2b5d70
+bootloader.bin                       68180d64b3c3c56e780440fd78a762a54c5b73d0e76cb2edb72e9a549a4ddd34
+partition-table.bin                  392125fd8d91d3fbf8f4b5dde20032f047492e2415c339b4bf222eaf14732dc3
+ota_data_initial.bin                 7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f
+esp-miner-factory-BitRex-BM1370-v1.1.3-brx1.bin bf6949be11f7a1925f99116a43965ef96894378b20333266d8e4d5fc9b5ab8df</code>
+        </details>
+      </div>
+    </div>
+
 
   </div>
 </section>
@@ -413,7 +469,15 @@ ota_data_initial.bin 84d04c9d6cc8ef35bf825d51a5277699</code>
 </div><!-- /wrap -->
 
 <script type="module"
-  src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module">
+setupMode({
+  modeId:'modeBm1370', noteId:'noteBm1370', stId:'stBm1370',
+  updateBtnId:'btnBm1370U', factoryBtnId:'btnBm1370F',
+  noteUpdate:'Writes the app + Web-UI partitions only. Your pools, WiFi and settings stay intact. BitRex-BM1370 build is experimental and not yet validated on real hardware — first power-up with a current-limited PSU.',
+  noteFactory:'Erases the whole flash first, then writes bootloader + every partition — all settings wiped. BitRex-BM1370 build is experimental; use a current-limited PSU for the first power-up.',
+  okMsg:'✔ Done! The board is rebooting — it will appear on your network in ~30 s.'
+});
+</script>
 
 <script>
 /* ---- browser capability check ---- */
