@@ -384,10 +384,10 @@ ota_data_initial.bin 84d04c9d6cc8ef35bf825d51a5277699</code>
           <button type="button" class="mode-btn" data-mode="factory">🗑 Factory — full reset</button>
           <p class="mode-note" id="noteBm1370"></p>
         </div>
-        <esp-web-install-button id="btnBm1370U" manifest="manifest-bitrex-bm1370-update.json">
+        <esp-web-install-button id="btnBm1370U" manifest="manifest-bitrex-bm1370-update.json?v=brx1">
           <button slot="activate" class="amber">⬆&nbsp; Flash BitRex-BM1370 v1.1.3-brx1 update</button>
         </esp-web-install-button>
-        <esp-web-install-button id="btnBm1370F" manifest="manifest-bitrex-bm1370-factory.json" style="display:none">
+        <esp-web-install-button id="btnBm1370F" manifest="manifest-bitrex-bm1370-factory.json?v=brx1" style="display:none">
           <button slot="activate" class="amber">🗑&nbsp; Flash BitRex-BM1370 v1.1.3-brx1 factory</button>
         </esp-web-install-button>
         <div class="status" id="stBm1370">
@@ -470,13 +470,7 @@ esp-miner-factory-BitRex-BM1370-v1.1.3-brx1.bin bf6949be11f7a1925f99116a43965ef9
 
 <script type="module"
   src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module">
-setupMode({
-  modeId:'modeBm1370', noteId:'noteBm1370', stId:'stBm1370',
-  updateBtnId:'btnBm1370U', factoryBtnId:'btnBm1370F',
-  noteUpdate:'Writes the app + Web-UI partitions only. Your pools, WiFi and settings stay intact. BitRex-BM1370 build is experimental and not yet validated on real hardware — first power-up with a current-limited PSU.',
-  noteFactory:'Erases the whole flash first, then writes bootloader + every partition — all settings wiped. BitRex-BM1370 build is experimental; use a current-limited PSU for the first power-up.',
-  okMsg:'✔ Done! The board is rebooting — it will appear on your network in ~30 s.'
-});
+
 </script>
 
 <script>
@@ -561,7 +555,14 @@ setupMode({
   noteFactory:'Erases the whole flash first, then writes bootloader + every partition — all settings wiped. Gamma-LAN build is for LGA rev2.2 hardware only; never flash it on rev3.x.',
   okMsg:'✔ Done! The board is rebooting — it will appear on your network in ~30 s.'
 });
+setupMode({
+  modeId:'modeBm1370', noteId:'noteBm1370', stId:'stBm1370',
+  updateBtnId:'btnBm1370U', factoryBtnId:'btnBm1370F',
+  noteUpdate:'Writes the app + Web-UI partitions only. Your pools, WiFi and settings stay intact. BitRex-BM1370 build is experimental and not yet validated on real hardware — first power-up with a current-limited PSU.',
+  noteFactory:'Erases the whole flash first, then writes bootloader + every partition — all settings wiped. BitRex-BM1370 build is experimental; use a current-limited PSU for the first power-up.',
+  okMsg:'✔ Done! The board is rebooting — it will appear on your network in ~30 s.'
+});
 </script>
 
-</body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6e03005db383441',t:'MTc5Nzk1MzYzNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e03005db383441',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
