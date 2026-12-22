@@ -1,6 +1,6 @@
 {
   "name": "NerdOCTAXE-Gamma4 (Rev 2.2, 4 ASIC active) + LAN \u2014 Update",
-  "version": "v1.1.3-g4",
+  "version": "v1.1.3-g4.1",
   "new_install_prompt_erase": true,
   "builds": [
     {

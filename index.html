@@ -364,16 +364,16 @@ ota_data_initial.bin 84d04c9d6cc8ef35bf825d51a5277699</code>
     <div class="fw">
       <span class="badge a">Gamma4 · Rev 2.2 · 4 ASIC active</span>
       <h3>🌐 NerdOCTAXE-Gamma4 + LAN</h3>
-      <p class="desc">ESP-Miner v1.1.3-g4 for NerdOCTAXE-Gamma Rev 2.2 with LAN-Adapter: only the first 4 BM1370 ASICs are addressed and activated — ASICs 5–8 are ignored and stay idle on the common core rail. Same Rev 2.2 hardware settings as Gamma-LAN (4-phase TPS53647, IMAX 180 for R_IMON 33.2 kΩ).</p>
+      <p class="desc">ESP-Miner v1.1.3-g4.1 for NerdOCTAXE-Gamma Rev 2.2 with LAN-Adapter: only the first 4 BM1370 ASICs are addressed and activated — ASICs 5–8 are ignored and stay idle on the common core rail. Same Rev 2.2 hardware settings as Gamma-LAN (4-phase TPS53647, IMAX 180 for R_IMON 33.2 kΩ).</p>
       <div class="specs">
         <span class="spec">Chip <b>ESP32-S3</b></span>
         <span class="spec">ASIC <b>4× active of 8×</b></span>
-        <span class="spec">Version <b>v1.1.3-g4</b></span>
+        <span class="spec">Version <b>v1.1.3-g4.1</b></span>
         <span class="spec">Input <b>12 V</b></span>
       </div>
       <ul class="feats">
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="3"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg> <span><b>rev2.2 hardware only</b> — never flash rev3.x (GPIO2/12 drive the temperature mux there)</span></li>
-        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> <span><b>Only ASICs 1–4 hash.</b> The driver never addresses chips 5–8 and sends work only to the first four — roughly half the power draw of a full 8-ASIC board.</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> <span><b>Only ASICs 1–4 hash.</b> Chips 5–8 are addressed but parked: PLL at minimum clock, cores not enabled, no jobs sent — roughly half the power draw of a full 8-ASIC board. Heatsink must still be mounted over all chips (common core rail).</span></li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> LAN-Adapter sandwich works out of the box (ETH preferred, WiFi fallback)</li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg> Per-ASIC temperatures read from ASIC registers (no mux)</li>
       </ul>
@@ -383,26 +383,26 @@ ota_data_initial.bin 84d04c9d6cc8ef35bf825d51a5277699</code>
           <button type="button" class="mode-btn" data-mode="factory">🗑 Factory — full reset</button>
           <p class="mode-note" id="noteGamma4"></p>
         </div>
-        <esp-web-install-button id="btnGamma4U" manifest="manifest-gamma4-lan-update.json?v=g4v1">
-          <button slot="activate" class="amber">⬆&nbsp; Flash Gamma4-LAN v1.1.3-g4 update</button>
+        <esp-web-install-button id="btnGamma4U" manifest="manifest-gamma4-lan-update.json?v=g4v2">
+          <button slot="activate" class="amber">⬆&nbsp; Flash Gamma4-LAN v1.1.3-g4.1 update</button>
         </esp-web-install-button>
-        <esp-web-install-button id="btnGamma4F" manifest="manifest-gamma4-lan-factory.json?v=g4v1" style="display:none">
-          <button slot="activate" class="amber">🗑&nbsp; Flash Gamma4-LAN v1.1.3-g4 factory</button>
+        <esp-web-install-button id="btnGamma4F" manifest="manifest-gamma4-lan-factory.json?v=g4v2" style="display:none">
+          <button slot="activate" class="amber">🗑&nbsp; Flash Gamma4-LAN v1.1.3-g4.1 factory</button>
         </esp-web-install-button>
         <div class="status" id="stGamma4">
           <div class="msg"><span class="dot"></span><span class="txt">Waiting…</span></div>
           <div class="bar"><i></i></div>
         </div>
         <details class="md5">
-          <summary>Binary checksums (MD5 &amp; SHA256) — v1.1.3-g4</summary>
+          <summary>Binary checksums (MD5 &amp; SHA256) — v1.1.3-g4.1</summary>
           <code># MD5
-esp-miner-factory.bin  5621334d19d5c61bbeed6134ec736f7a
-esp-miner-update.bin   eea1d2e40fcd16017103732112d91846
-esp-miner.bin          8142e911b70bc2ad74e46b561ab2035c
+esp-miner-factory.bin  93d27810bc6e0c81a21f3f9cead6cd2f
+esp-miner-update.bin   04d9bf9882564dd8ce4649d74848019d
+esp-miner.bin          5da9c911076d59c49909cb098eabf10d
 # SHA256
-esp-miner-factory.bin  263101a6c95db526ad2e732f87f1bff04ccb501a235214e681e1c8a7ce05e4cd
-esp-miner-update.bin   cab1c02d1f19602ed0af7a224addcbace96d296de58d20c4fd2d6250eea219e5
-esp-miner.bin          5e4c54197efb2b056422c398afd057bed30861b95cc2bb01308248032f26866a</code>
+esp-miner-factory.bin  4372af1fe1dd46b995ade634849639b0cf48503c1264d1c35021b4eaa6b7bd66
+esp-miner-update.bin   3183dff595cc2f00d9a4e8ef6671e09b310d72073748dece13ba42cb4353c378
+esp-miner.bin          2cd93ba6ff5f2d7be764de741a1f831f40b21fa18917646fa71b6270314d4ffe</code>
         </details>
       </div>
     </div>
